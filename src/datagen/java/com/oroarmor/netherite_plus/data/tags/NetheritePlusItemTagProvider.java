@@ -36,6 +36,7 @@ import net.fabricmc.fabric.api.tag.convention.v2.ConventionalItemTags;
 import com.oroarmor.netherite_plus.tags.NetheritePlusBlockTags;
 import com.oroarmor.netherite_plus.tags.NetheritePlusItemTags;
 import com.oroarmor.netherite_plus.world.item.NetheritePlusItemIds;
+import com.oroarmor.netherite_plus.world.level.block.NetheritePlusBlockItemsIds;
 
 public class NetheritePlusItemTagProvider extends FabricTagsProvider.ItemTagsProvider {
 	public NetheritePlusItemTagProvider(FabricPackOutput output, CompletableFuture<HolderLookup.Provider> registryLookupFuture, BlockTagsProvider blockTagsProvider) {
@@ -49,6 +50,9 @@ public class NetheritePlusItemTagProvider extends FabricTagsProvider.ItemTagsPro
 		this
 				.tag(ConventionalItemTags.SHULKER_BOXES)
 				.addTag(NetheritePlusItemTags.NETHERITE_SHULKER_BOXES);
+
+		this.builder(ItemTags.SULFUR_CUBE_ARCHETYPE_SLOW_FLAT)
+				.add(NetheritePlusBlockItemsIds.FAKE_NETHERITE_BLOCK);
 
 		this
 				.tag(ItemTags.BOW_ENCHANTABLE)

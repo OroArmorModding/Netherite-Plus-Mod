@@ -54,10 +54,23 @@ public class NetheritePlusBlockTagProvider extends FabricTagsProvider.BlockTagsP
 
 		this
 				.builder(BlockTags.BEACON_BASE_BLOCKS)
-				.add(NetheritePlusBlockItemsIds.FAKE_NETHERITE_BLOCK.block());
+				.add(NetheritePlusBlockItemsIds.FAKE_NETHERITE_BLOCK);
+
+		this
+				.builder(BlockTags.MINEABLE_WITH_PICKAXE)
+				.add(NetheritePlusBlockItemsIds.FAKE_NETHERITE_BLOCK);
+
+		this
+				.builder(BlockTags.NEEDS_STONE_TOOL)
+				.add(NetheritePlusBlockItemsIds.FAKE_NETHERITE_BLOCK);
 
 		this
 				.builder(BlockTags.ANVIL)
-				.add(NetheritePlusBlockItemsIds.NETHERITE_ANVIL.block());
+				.add(NetheritePlusBlockItemsIds.NETHERITE_ANVIL);
+
+		this
+				.builder(BlockTags.BLOCKS_MOTION_NO_LEAVES)
+				.add(NetheritePlusBlockItemsIds.FAKE_NETHERITE_BLOCK)
+				.add(NetheritePlusBlockItemsIds.NETHERITE_BEACON);
 	}
 }

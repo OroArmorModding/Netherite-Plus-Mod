@@ -1,4 +1,11 @@
-Version 3.0.3
+Version 3.0.4
+
+- Fixed issues relating to blocks and items missing in vanilla tags.
+  - Fake Netherite Block is minable with stone+ pickaxes.
+  - Made the Fake Netherite Block and Netherite Beacon be in all the same tags as their vanilla versions.
+  - Fake Netherite Block is in the "Slow Flat" Sulfur Cube archetype.
+----
+- Version 3.0.3
 
 - Fixed a crash trying to set beacon effects on a dedicated server
 ----
