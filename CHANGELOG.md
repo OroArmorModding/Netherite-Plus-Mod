@@ -1,3 +1,7 @@
+Version 3.0.3
+
+- Fixed a crash trying to set beacon effects on a dedicated server
+----
 Version 3.0.2
 
 - Fixed an issue not being able to add Unbreaking or Mending to Netherite Elytra

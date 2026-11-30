@@ -97,7 +97,7 @@ public class NetheritePlusMod implements ModInitializer {
 							return;
 						}
 
-						if (!menu.setEffects(payload.primary(), payload.secondary(), payload.tertiary())) {
+						if (!menu.updateEffects(payload.primary(), payload.secondary(), payload.tertiary())) {
 							context
 									.responseSender()
 									.disconnect(Component.translatable("multiplayer.disconnect.generic"));

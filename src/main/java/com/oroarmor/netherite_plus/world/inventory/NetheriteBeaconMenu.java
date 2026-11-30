@@ -44,9 +44,6 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.Level;
 
-import net.fabricmc.api.EnvType;
-import net.fabricmc.api.Environment;
-
 import com.oroarmor.netherite_plus.world.level.block.NetheritePlusBlocks;
 import com.oroarmor.netherite_plus.world.level.block.entity.NetheriteBeaconBlockEntity;
 
@@ -163,31 +160,27 @@ public class NetheriteBeaconMenu extends AbstractContainerMenu {
 		return itemStack;
 	}
 
-	@Environment(EnvType.CLIENT)
 	public int getLevels() {
 		return propertyDelegate.get(0);
 	}
 
-	@Environment(EnvType.CLIENT)
 	@Nullable
 	public Holder<MobEffect> getPrimaryEffect() {
 		return BeaconMenu.decodeEffect(propertyDelegate.get(1));
 	}
 
-	@Environment(EnvType.CLIENT)
 	@Nullable
 	public Holder<MobEffect> getSecondaryEffect() {
 		return BeaconMenu.decodeEffect(propertyDelegate.get(2));
 	}
 
-	@Environment(EnvType.CLIENT)
 	@Nullable
 	public Holder<MobEffect> getTertiaryEffect() {
 		return BeaconMenu.decodeEffect(propertyDelegate.get(3));
 	}
 
 	@SuppressWarnings("OptionalUsedAsFieldOrParameterType")
-	public boolean setEffects(Optional<Holder<MobEffect>> primary, Optional<Holder<MobEffect>> secondary, Optional<Holder<MobEffect>> tertiary) {
+	public boolean updateEffects(Optional<Holder<MobEffect>> primary, Optional<Holder<MobEffect>> secondary, Optional<Holder<MobEffect>> tertiary) {
 		if (paymentSlot.hasItem()) {
 			int levels = this.getLevels();
 			Holder<MobEffect> primaryEffect = primary.orElse(null);
