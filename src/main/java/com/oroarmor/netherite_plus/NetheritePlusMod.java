@@ -48,6 +48,7 @@ import com.oroarmor.netherite_plus.world.entity.effect.NetheritePlusStatusEffect
 import com.oroarmor.netherite_plus.world.inventory.NetheriteBeaconMenu;
 import com.oroarmor.netherite_plus.world.inventory.NetheritePlusMenuType;
 import com.oroarmor.netherite_plus.world.item.NetheritePlusItems;
+import com.oroarmor.netherite_plus.world.item.enchantment.NetheritePlusEnchantments;
 
 public class NetheritePlusMod implements ModInitializer {
 	public static final String MOD_ID = "netherite_plus";
@@ -66,6 +67,7 @@ public class NetheritePlusMod implements ModInitializer {
 
 	public void onInitialize() {
 		NetheritePlusItems.init();
+		NetheritePlusEnchantments.init();
 		NetheritePlusMenuType.init();
 		NetheritePlusStatusEffects.init();
 		NetheritePlusCriteriaTriggers.init();

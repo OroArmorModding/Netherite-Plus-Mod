@@ -13,6 +13,8 @@
     "AnvilMenuMixin",
     "CauldronInteractionDispatcherAccessor",
     "CauldronInteractionsMixin",
+    "CompositeLootItemConditionAccessor",
+    "EnchantmentBuilderAccessor",
     "LivingEntityMixin",
     "ServerPlayerMixin",
     "ShulkerBoxBlockEntityMixin",
